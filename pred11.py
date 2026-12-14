@@ -83,6 +83,11 @@ class PolyLine:
     def __init__(self, *points):
         self.__vertices = points
         
+    def print(self):
+        print('PolylineG')
+        for p in pol:
+            p.print()
+        
 class GO:
     def __init__(self, line, color):
         self.__line = line
@@ -111,24 +116,31 @@ class PolyLineG(GO, Point):
         GO.__init__(self, line, color)
         self.__vertices = points
         
-    def print():
+    def print(self):
         print('PolylineG')
         for p in pol:
             p.print()
             
-    
+#Create points
 p1 = Point(45, 45)
 p1.print()
 p2 = Point(10, 10)
 p2.print()
-x1 = p1.x
-y1 = p1.y
+
+#Getters
 x11 = p1.getX()
 y11 = p1.getY()
 
-#Properties
-p1.x = 27
+#Setters
 p1.setX(27)
+p1.setY(29)
+
+#Properties
+x1 = p1.x
+y1 = p1.y
+
+p1.x = 27
+p1.y = 29
 
 #Composition
 l = Line(p1, p2)
